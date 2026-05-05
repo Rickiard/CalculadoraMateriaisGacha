@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculadoraMateriaisGacha", "CalculadoraMateriaisGacha\CalculadoraMateriaisGacha.csproj", "{B85652D8-7E77-47F9-9A07-F66C70E3E583}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B85652D8-7E77-47F9-9A07-F66C70E3E583}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B85652D8-7E77-47F9-9A07-F66C70E3E583}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B85652D8-7E77-47F9-9A07-F66C70E3E583}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B85652D8-7E77-47F9-9A07-F66C70E3E583}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E30CD15-CEC2-421B-92F4-60FD09009539}
+	EndGlobalSection
+EndGlobal
